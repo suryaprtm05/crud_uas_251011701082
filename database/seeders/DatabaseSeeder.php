@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
 
         $kegiatanList = [
             [
-                'gambar'        => 'ekskul/gambar1.jpg',
+                'gambar'        => 'images/ekskul/gambar1.jpg',
                 'nama_kegiatan' => 'UKM Bulutangkis & Atletik',
                 'hari'          => 'Sabtu',
                 'waktu'         => '08:00 - 11:00 WIB',
@@ -34,7 +34,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Wadah pengembangan bakat mahasiswa di bidang olahraga bulutangkis, teknik smash, footwork, serta persiapan turnamen POMNAS antar perguruan tinggi.',
             ],
             [
-                'gambar'        => 'ekskul/gambar2.jpg',
+                'gambar'        => 'images/ekskul/gambar2.jpg',
                 'nama_kegiatan' => 'UKM Robotika & Internet of Things',
                 'hari'          => 'Rabu',
                 'waktu'         => '15:30 - 18:00 WIB',
@@ -42,7 +42,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Komunitas riset dan perakitan mikrokontroler, otomasi berbasis IoT, serta pengembangan robot line follower dan drone untuk kompetisi teknologi nasional.',
             ],
             [
-                'gambar'        => 'ekskul/gambar3.jpg',
+                'gambar'        => 'images/ekskul/gambar3.jpg',
                 'nama_kegiatan' => 'UKM Paduan Suara Mahasiswa (PSM)',
                 'hari'          => 'Kamis',
                 'waktu'         => '16:00 - 18:30 WIB',
@@ -50,7 +50,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Melatih teknik vokal, harmonisasi suara, dan penampilan paduan suara untuk acara resmi wisuda kampus maupun festival paduan suara tingkat nasional.',
             ],
             [
-                'gambar'        => 'ekskul/gambar4.jpg',
+                'gambar'        => 'images/ekskul/gambar4.jpg',
                 'nama_kegiatan' => 'Mahasiswa Pecinta Alam (MAPALA)',
                 'hari'          => 'Minggu',
                 'waktu'         => '07:00 - 14:00 WIB',
@@ -58,7 +58,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Kegiatan kepencintaalaman meliputi navigasi darat, mountaineering, panjat tebing, konservasi lingkungan, serta tanggap darurat bencana alam.',
             ],
             [
-                'gambar'        => 'ekskul/gambar5.jpg',
+                'gambar'        => 'images/ekskul/gambar5.jpg',
                 'nama_kegiatan' => 'UKM Fotografi & Sinematografi',
                 'hari'          => 'Jumat',
                 'waktu'         => '15:00 - 17:30 WIB',
@@ -66,7 +66,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Eksplorasi teknik pencahayaan kamera, street photography, produksi film pendek, serta liputan dokumentasi visual berbagai acara kemahasiswaan.',
             ],
             [
-                'gambar'        => 'ekskul/gambar6.jpg',
+                'gambar'        => 'images/ekskul/gambar6.jpg',
                 'nama_kegiatan' => 'UKM Futsal & Sepak Bola',
                 'hari'          => 'Selasa',
                 'waktu'         => '18:30 - 21:00 WIB',
@@ -74,7 +74,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Program latihan fisik, taktik permainan tim, dan sparing rutin guna membentuk skuad inti kampus dalam liga futsal mahasiswa.',
             ],
             [
-                'gambar'        => 'ekskul/gambar7.jpg',
+                'gambar'        => 'images/ekskul/gambar7.jpg',
                 'nama_kegiatan' => 'Student English Debate & Club',
                 'hari'          => 'Senin',
                 'waktu'         => '15:30 - 17:30 WIB',
@@ -82,7 +82,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Ruang praktik public speaking, debat bahasa Inggris sistem parlemen Asia-Inggris, serta persiapan kompetisi debat ilmiah antar universitas.',
             ],
             [
-                'gambar'        => 'ekskul/gambar8.jpg',
+                'gambar'        => 'images/ekskul/gambar8.jpg',
                 'nama_kegiatan' => 'UKM Seni Tari Tradisional & Modern',
                 'hari'          => 'Rabu',
                 'waktu'         => '16:00 - 18:30 WIB',
@@ -90,7 +90,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Pelestarian tari tradisional Nusantara sekaligus koreografi tari kontemporer sebagai pengisi pertunjukan seni dan duta budaya kampus.',
             ],
             [
-                'gambar'        => 'ekskul/gambar9.jpg',
+                'gambar'        => 'images/ekskul/gambar9.jpg',
                 'nama_kegiatan' => 'UKM Kewirausahaan & Inkubator Bisnis',
                 'hari'          => 'Kamis',
                 'waktu'         => '15:30 - 17:30 WIB',
@@ -98,7 +98,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Pendampingan penyusunan business plan, digital marketing, branding produk mahasiswa, serta persiapan pendanaan program wirausaha merdeka.',
             ],
             [
-                'gambar'        => 'ekskul/gambar10.jpg',
+                'gambar'        => 'images/ekskul/gambar10.jpg',
                 'nama_kegiatan' => 'UKM E-Sports & Game Development',
                 'hari'          => 'Jumat',
                 'waktu'         => '19:00 - 21:30 WIB',
