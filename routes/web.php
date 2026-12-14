@@ -31,4 +31,9 @@ Route::middleware('auth')->prefix('admin')->group(function () {
     // Edit Visi & Misi
     Route::get('/profil', [ProfilController::class, 'edit'])->name('admin.profil.edit');
     Route::put('/profil', [ProfilController::class, 'update'])->name('admin.profil.update');
+
+    Route::get('/setup-db-rahasia', function () {
+    \Illuminate\Support\Facades\Artisan::call('migrate:fresh', ['--seed' => true, '--force' => true]);
+    return 'Database berhasil diisi! Silakan hapus route ini setelah selesai.';
+});
 });
