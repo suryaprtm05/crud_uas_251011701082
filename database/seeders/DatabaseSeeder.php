@@ -66,7 +66,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi'     => 'Eksplorasi teknik pencahayaan kamera, street photography, produksi film pendek, serta liputan dokumentasi visual berbagai acara kemahasiswaan.',
             ],
             [
-                'gambar'        => 'images/ekskul/gambar6.jpg',
+                'gambar'        => 'images/ekskul/gambar6.png',
                 'nama_kegiatan' => 'UKM Futsal & Sepak Bola',
                 'hari'          => 'Selasa',
                 'waktu'         => '18:30 - 21:00 WIB',
