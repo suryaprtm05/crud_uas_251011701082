@@ -1,0 +1,17 @@
+kind: wasmer.io/App.v0
+name: crud_uas_251011701082
+package: .
+env:
+  APP_NAME: "EkskulHub UNPAM"
+  APP_ENV: production
+  APP_DEBUG: "false"
+  APP_KEY: "base64:VZxYXHfJxeKOPXwmRMOKkrKJcgdMEtWNtDJeuZH8h6U="
+  APP_URL: "https://crud_uas_251011701082.wasmer.app"
+  SESSION_DRIVER: database
+  CACHE_STORE: database
+  DB_CONNECTION: mysql
+  DB_HOST: "db.fr-roub1.bengt.wasmernet.com"
+  DB_PORT: "20184"
+  DB_DATABASE: "db_33cc21ed"
+  DB_USERNAME: "user_32476ce8"
+  DB_PASSWORD: "pw_sS2QAIVynSXc5Oz4xG1urLupy4vipNNU"

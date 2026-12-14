@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\User;
+use App\Models\Profil;
 use App\Models\Ekstrakurikuler;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;

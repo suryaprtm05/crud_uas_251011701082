@@ -1,0 +1,15 @@
+[package]
+name = "suryaprtm05/crud-uas-251011701082"
+version = "0.1.0"
+description = "UAS Rekayasa Web - Data Kegiatan Ekstrakurikuler"
+
+[dependencies]
+"php/php" = "8.3.*"
+
+[fs]
+"/app" = "."
+
+[[command]]
+name = "run"
+module = "php/php:php"
+runner = "wasi"
